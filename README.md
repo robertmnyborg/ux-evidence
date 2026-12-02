@@ -38,6 +38,10 @@ An agent asked for a new screen goes straight to polished mocks. Nobody named th
 - **Measurement.** A perception and trust question bank, a quarterly tracker blueprint, experiment guardrails, and criteria a metric must meet before it goes on a dashboard.
 - **Templates.** Research plan, design review, and findings report.
 
+## It's working if
+
+Before any UI code for a new flow, the agent has written who the user is, the one pain the screen solves, and a launch bar with a numeric success metric and a kill condition. A copy tweak goes straight through with no gates.
+
 ## Hand-offs
 
 Optional companion skills, used if installed: `impeccable` (visual craft and critique), `trustworthy-insights`, `causal-claim`, and `job-card` (the last three from the author's analyst-rigor-skills repo).
