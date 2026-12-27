@@ -36,7 +36,8 @@ An agent asked for a new screen goes straight to polished mocks. Nobody named th
 - **Method picker.** Ten research method cards (expectation test, hotspot perception survey, density ladder, holdout survey, and others), each with setup, starting sample size, what to measure, when not to use it, and a solo version for one builder plus an agent.
 - **Design principles.** 23 checks on density, trust, provenance, navigation, and attention vs importance. Numeric thresholds are labeled starting assumptions to replace with your own data.
 - **Measurement.** A perception and trust question bank, a quarterly tracker blueprint, experiment guardrails, and criteria a metric must meet before it goes on a dashboard.
-- **Templates.** Research plan, design review, and findings report.
+- **Demo check.** After the build, the agent walks the screens as a first-time user and points at a screenshot for each of five answers: who it is for, what you decided, whether the core loop holds, why they return in week three, and why they would want to use it.
+- **Templates.** Research plan, design review, findings report, and demo check.
 
 ## It's working if
 
@@ -48,7 +49,7 @@ Optional companion skills, used if installed: `impeccable` (visual craft and cri
 
 ## Credits
 
-Builds on publicly documented methods: the Working Backwards press release and FAQ, the cognitive walkthrough (Wharton, Rieman, Lewis, Polson), story mapping (Jeff Patton), assumption mapping (David Bland), the value / usability / feasibility / viability risks (Marty Cagan), and Nielsen Norman Group usability guidance. The gates and checks are my own synthesis.
+Builds on publicly documented methods: the Working Backwards press release and FAQ, the cognitive walkthrough (Wharton, Rieman, Lewis, Polson), story mapping (Jeff Patton), assumption mapping (David Bland), the value / usability / feasibility / viability risks (Marty Cagan), Nielsen Norman Group usability guidance, and Jaclyn Konzelmann's "What I Look For in an AI PM, Part 4" (the demo check). The gates and checks are my own synthesis.
 
 ## License
 

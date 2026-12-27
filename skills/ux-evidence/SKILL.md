@@ -59,6 +59,19 @@ Before presenting any UI, check it against `reference/principles.md`. The six ch
 5. **Attention vs importance.** Loud emphasis needs substance behind it. Measure first click and intent separately.
 6. **Balance.** Curated content shows its spread (counts, a low and a high example). All-positive content reads as hiding something.
 
+## Demo check (after the build)
+
+The gates above are answered in the plan. After the build, the same answers must be visible in the product, because a person watching a demo sees the screens and not the plan. Adapted from Jaclyn Konzelmann, "What I Look For in an AI PM, Part 4".
+
+Walk the built screens in order as a first-time user (open, act, recover, return). Screenshot each step. Then answer five questions, each pointing at an element on a screenshot:
+1. **Who is it for?** Defaults, presets, copy, and first-screen data fit one specific user.
+2. **What did you decide?** One action is primary. Name what you cut and why.
+3. **Does the core loop hold?** A newcomer knows what to do on open. Start, stop, cancel, edit, and partial completion each have a visible path.
+4. **Why would they be back in week three?** A visible mechanism tied to a point of view on why people quit. A stock goal or a plain streak does not count.
+5. **Does the design make them want to use it?** The first viewport speaks to this user's goal.
+
+If the screen does not show an answer, change the build and shoot again. Do not explain the answer in prose. Write the check with `templates/demo-check.md`. Skip it for a reversible tweak inside an existing pattern, or for a report rather than a product people return to.
+
 ## Input-request artifacts
 
 A sheet, form, or doc that colleagues fill in or confirm is a UI, and its users skip anything that looks like work. The message that links it should open with who must act, what they must do, and by when.
